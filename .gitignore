@@ -1,0 +1,12 @@
+# System
+.DS_Store
+Thumbs.db
+
+# Logs & Temp
+*.log
+*.tmp
+*.bak
+
+# Secrets
+.env
+secrets.json
