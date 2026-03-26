@@ -1,0 +1,21 @@
+# System
+.DS_Store
+Thumbs.db
+
+# Logs & Temp
+*.log
+*.tmp
+*.bak
+
+# Secrets
+.env
+secrets.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Local Test/Benchmark Artifacts
+benchmark_optimization.py
+regression_check.py
+test_genome.md

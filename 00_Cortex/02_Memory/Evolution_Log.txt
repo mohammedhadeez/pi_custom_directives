@@ -1,0 +1,9 @@
+# 🧬 EVOLUTION LOG
+# MASTER ARCHITECT MEMORY
+# DO NOT DELETE. APPEND ONLY.
+
+[2026-02-10 01:53:10] [INIT] Repository "pi_custom_directives" initialized via Genesis Protocol.
+[2026-02-10 01:53:10] [LESSON] Windows filenames cannot contain colon (:). Sanitization is mandatory.
+[2026-02-10 01:53:10] [LESSON] PowerShell -ThrottleLimit should match $env:NUMBER_OF_PROCESSORS.
+[2026-02-10 01:53:10] [RECOVERY] Scanned C:\Users\thakk\Desktop\Ollama_RAW_DUMP.txt.
+[2026-02-10 01:53:10] [LESSON] (Recovered) Always check for 'Thinking' column in dumps.
